@@ -1,5 +1,7 @@
 # Semantic Types
 
+**Maintenance status:** This fork was created to migrate Semantic Types to newer .NET targets for another project. It is not actively maintained by LTRData. An interested developer is welcome to take over maintenance.
+
 Semantic Types help make domain concepts explicit in C# and VB.NET. For example, an `EmailAddress` parameter communicates more than a `string` parameter, and a constructor can validate input before it enters the rest of an application. Distinct types also let the compiler catch accidental substitutions when APIs use those concrete types.
 
 ## About this LTRData fork
